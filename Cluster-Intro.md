@@ -208,6 +208,7 @@ When you start PuTTY, you will be presented with a connection screen.
 Assuming you want to make your first connection to flapjack, enter
 flapjack.jacks.local in the Host Name field.
 
+![PuTTY screenshot](https://github.com/sdsu-unrc/hello-world/tree/master/img/puttycap02.png)
 ![image](puttycap01.png)
 
 When you click Open you should see the black PuTTY terminal window
