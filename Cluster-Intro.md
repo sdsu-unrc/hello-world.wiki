@@ -208,12 +208,12 @@ When you start PuTTY, you will be presented with a connection screen.
 Assuming you want to make your first connection to flapjack, enter
 flapjack.jacks.local in the Host Name field.
 
-[[https://github.com/sdsu-unrc/hello-world/blob/master/img/puttycap02.png|alt=PuTTY screenshot]]
+[[https://github.com/sdsu-unrc/hello-world/blob/master/img/puttycap01.png]]
 
 When you click Open you should see the black PuTTY terminal window
 appear and then a message similar to the following.
 
-![image](puttycap02.png)
+[[https://github.com/sdsu-unrc/hello-world/blob/master/img/puttycap01.png]]
 
 This message about the encryption key should appear only the *first*
 time you connect to a given server from a particular computer. PuTTY is
